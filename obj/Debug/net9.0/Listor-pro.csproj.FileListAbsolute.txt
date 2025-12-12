@@ -1,0 +1,14 @@
+C:\Programmering\Listor-pro\bin\Debug\net9.0\Listor-pro.exe
+C:\Programmering\Listor-pro\bin\Debug\net9.0\Listor-pro.deps.json
+C:\Programmering\Listor-pro\bin\Debug\net9.0\Listor-pro.runtimeconfig.json
+C:\Programmering\Listor-pro\bin\Debug\net9.0\Listor-pro.dll
+C:\Programmering\Listor-pro\bin\Debug\net9.0\Listor-pro.pdb
+C:\Programmering\Listor-pro\obj\Debug\net9.0\Listor-pro.GeneratedMSBuildEditorConfig.editorconfig
+C:\Programmering\Listor-pro\obj\Debug\net9.0\Listor-pro.AssemblyInfoInputs.cache
+C:\Programmering\Listor-pro\obj\Debug\net9.0\Listor-pro.AssemblyInfo.cs
+C:\Programmering\Listor-pro\obj\Debug\net9.0\Listor-pro.csproj.CoreCompileInputs.cache
+C:\Programmering\Listor-pro\obj\Debug\net9.0\Listor-pro.dll
+C:\Programmering\Listor-pro\obj\Debug\net9.0\refint\Listor-pro.dll
+C:\Programmering\Listor-pro\obj\Debug\net9.0\Listor-pro.pdb
+C:\Programmering\Listor-pro\obj\Debug\net9.0\Listor-pro.genruntimeconfig.cache
+C:\Programmering\Listor-pro\obj\Debug\net9.0\ref\Listor-pro.dll
